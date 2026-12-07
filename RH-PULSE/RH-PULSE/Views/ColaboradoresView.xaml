@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RH_PULSE.Views.ColaboradoresView"
+             Title="Equipe e Colaboradores">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <Border BackgroundColor="{StaticResource MainColor}"
+                    Padding="20"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 16">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Gestão de Colaboradores"
+                           TextColor="White"
+                           FontSize="22"
+                           FontAttributes="Bold" />
+                    <Label Text="Visualize os colaboradores ativos, cargos, departamentos e status de férias da empresa."
+                           TextColor="#E6E0FF"
+                           FontSize="14" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="{StaticResource CardBgColor}"
+                    Stroke="{StaticResource CardBorderColor}"
+                    StrokeThickness="1"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 14">
+                <Label Text="• Ana Paula Silva — Analista de RH Sênior
+• Carlos Eduardo Lima — Desenvolvedor Full-Stack
+• Mariana Costa — Coordenadora de Operações
+• Rafael Santos — Designer UI/UX"
+                       TextColor="{StaticResource DarkTextColor}"
+                       FontSize="14"
+                       LineHeight="1.4" />
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

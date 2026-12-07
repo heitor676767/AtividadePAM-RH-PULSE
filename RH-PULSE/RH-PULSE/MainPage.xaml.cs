@@ -1,24 +1,17 @@
-﻿namespace RH_PULSE
+using RH_PULSE.ViewModels;
+
+namespace RH_PULSE
 {
     public partial class MainPage : ContentPage
     {
-        int count = 0;
+        private readonly MainPageViewModel _viewModel;
 
         public MainPage()
         {
             InitializeComponent();
-        }
-
-        private void OnCounterClicked(object? sender, EventArgs e)
-        {
-            count++;
-
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
-
-            SemanticScreenReader.Announce(CounterBtn.Text);
+            _viewModel = new MainPageViewModel();
+            BindingContext = _viewModel;
+            Title = "Home";
         }
     }
 }

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RH_PULSE.Views.DescricaoView"
+             Title="Descrição do Projeto">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <Border BackgroundColor="{StaticResource MainColor}"
+                    Padding="20"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 16">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Funcionalidades Principais"
+                           TextColor="White"
+                           FontSize="22"
+                           FontAttributes="Bold" />
+                    <Label Text="Interface construída com Shell Flyout lateral e menu de rodapé com ícones, abas de navegação e cards interativos."
+                           TextColor="#E6E0FF"
+                           FontSize="14" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="{StaticResource CardBgColor}"
+                    Stroke="{StaticResource CardBorderColor}"
+                    StrokeThickness="1"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 14">
+                <Label Text="• Navegação fluida sem necessidade de login
+• Estilização com ResourceDictionary (Colors.xaml e Styles.xaml)
+• Cards clicáveis na Home via Commands e TapGestureRecognizer"
+                       TextColor="{StaticResource DarkTextColor}"
+                       FontSize="14"
+                       LineHeight="1.4" />
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

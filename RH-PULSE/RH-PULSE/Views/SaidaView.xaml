@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RH_PULSE.Views.SaidaView"
+             Title="Sessão Encerrada">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <Border BackgroundColor="{StaticResource MainColor}"
+                    Padding="20"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 16">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Você saiu do RH Pulse"
+                           TextColor="White"
+                           FontSize="22"
+                           FontAttributes="Bold" />
+                    <Label Text="O menu lateral (Flyout) foi desabilitado nesta tela conforme configurado no Shell."
+                           TextColor="#E6E0FF"
+                           FontSize="14" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="{StaticResource CardBgColor}"
+                    Stroke="{StaticResource CardBorderColor}"
+                    StrokeThickness="1"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 14">
+                <Label Text="Clique no botão abaixo caso deseje retornar à tela inicial."
+                       TextColor="{StaticResource DarkTextColor}"
+                       FontSize="14"
+                       LineHeight="1.4" />
+            </Border>
+                <Button Text="Voltar para a Home"
+                        BackgroundColor="{StaticResource MainColor}"
+                        TextColor="White"
+                        Clicked="OnVoltarHomeClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
